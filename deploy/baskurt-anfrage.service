@@ -1,0 +1,13 @@
+[Unit]
+Description=Baskurt Architekten - Anfrageformular (Mail-Dienst)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/baskurt-architekten/anfrage.py
+EnvironmentFile=/etc/baskurt-anfrage.env
+Restart=always
+User=nobody
+Group=nogroup
+
+[Install]
+WantedBy=multi-user.target

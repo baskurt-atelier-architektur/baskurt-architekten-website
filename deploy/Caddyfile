@@ -1,0 +1,28 @@
+baskurt-architekten.de {
+    redir https://www.baskurt-architekten.de{uri} permanent
+}
+
+www.baskurt-architekten.de {
+    root * /var/www/baskurt-architekten
+    encode zstd gzip
+    redir /projektentwicklung-planung-nrw https://www.baskurt-architekten.de/bauvoranfrage permanent
+    redir /genehmigungsplanung-nutzungsanderung-nrw https://www.baskurt-architekten.de/bauantrag permanent
+    redir /ausfuhrungsplanung-bauleitung-nrw https://www.baskurt-architekten.de/bauleitung permanent
+    redir /architekt-fur-bauantrag-genehmigungsplanung-in-nrw https://www.baskurt-architekten.de/bauantrag permanent
+    redir /architekt-leistungen https://www.baskurt-architekten.de/leistungen permanent
+    redir /bauantrag-waltrop https://www.baskurt-architekten.de/architekt-waltrop permanent
+    @slash path_regexp slash ^(.+)/$
+    redir @slash {re.slash.1} permanent
+    try_files {path} {path}/index.html
+    file_server
+    handle_errors {
+        rewrite * /404.html
+        file_server
+    }
+    @assets path /img/* /static/* /og/*
+    header @assets Cache-Control "public, max-age=31536000, immutable"
+    header X-Content-Type-Options nosniff
+    header Referrer-Policy strict-origin-when-cross-origin
+    # Formular: /api/anfrage an den Mail-Dienst weiterleiten (vor dem Livegang einrichten und testen)
+    reverse_proxy /api/* 127.0.0.1:8787
+}
