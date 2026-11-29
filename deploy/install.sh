@@ -34,17 +34,13 @@ echo "== 4/6 Formular-Dienst"
 mkdir -p /opt/baskurt-architekten
 cp "$SRC/deploy/anfrage.py" /opt/baskurt-architekten/anfrage.py
 cp "$SRC/deploy/baskurt-anfrage.service" /etc/systemd/system/baskurt-anfrage.service
-if [ ! -f /etc/baskurt-anfrage.env ]; then
-  read -rp "E-Mail-Adresse des Postfachs fuer Anfragen: " M </dev/tty
-  echo "Passwort dieses Postfachs (es erscheinen keine Zeichen):"
-  read -rs P </dev/tty; echo
-  umask 077
-  printf 'SMTP_HOST=smtp.ionos.de\nSMTP_PORT=587\nSMTP_USER=%s\nSMTP_PASS=%s\nMAIL_TO=%s\n' "$M" "$P" "$M" > /etc/baskurt-anfrage.env
-  chmod 600 /etc/baskurt-anfrage.env; unset P
-fi
 systemctl daemon-reload
-systemctl enable baskurt-anfrage >/dev/null 2>&1
-systemctl restart baskurt-anfrage
+if [ -f /etc/baskurt-anfrage.env ]; then
+  systemctl enable baskurt-anfrage >/dev/null 2>&1; systemctl restart baskurt-anfrage
+else
+  echo "   Postfach noch nicht eingerichtet: spaeter mit  bash /root/mail.sh"
+fi
+curl -fsSL -o /root/mail.sh https://raw.githubusercontent.com/baskurt-atelier-architektur/baskurt-architekten-website/main/deploy/mail.sh || true
 echo "== 5/6 Caddy neu laden"
 systemctl reload caddy
 sleep 2
