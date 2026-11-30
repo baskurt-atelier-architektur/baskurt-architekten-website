@@ -605,7 +605,7 @@ p{margin:0}
 /* Runde 6 */
 .ft__top{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(0,1fr)!important}
 .ft__contact h4{font-size:11px;color:var(--b400);margin:0 0 12px;font-weight:500;letter-spacing:.08em}
-.nw{white-space:nowrap}
+.nw{white-space:nowrap;hyphens:manual;-webkit-hyphens:manual}
 .ft__contact a{color:var(--white)}
 @media (max-width:900px){.ft__top{grid-template-columns:1fr!important}.ft__contact address,.ft__social{font-size:15px}}
 .nav__tg{display:none}
@@ -670,7 +670,7 @@ p{margin:0}
 .ft__d summary::after{color:var(--white)}
 .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
 .vis{position:absolute;top:12px;right:12px;z-index:2;background:var(--white);color:var(--asphalt);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:6px 8px;line-height:1;pointer-events:none}
-figure:has(>.vis),button:has(>.vis){position:relative}
+figure:not(.slide):has(>.vis),button:has(>.vis){position:relative}
 .mbar{display:none}
 @media (max-width:900px){
  .mbar{display:grid;grid-template-columns:1fr 1.3fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--asphalt);border-top:1px solid var(--b800);padding-bottom:env(safe-area-inset-bottom);transform:translateY(110%);transition:transform .35s}
@@ -682,3 +682,9 @@ figure:has(>.vis),button:has(>.vis){position:relative}
 }
 @media (min-width:2200px){:root{--w:1680px}.nav a,.nav button{font-size:15px}}
 .about__card .label{background:transparent;padding:0;color:var(--b400)}
+
+/* Runde 8 */
+@media (max-width:900px){.reel__pin{padding-bottom:84px}}
+@media (max-width:600px){.phead h1,.phead--img h1,.art__head h1{font-size:clamp(29px,8.2vw,40px);hyphens:manual;-webkit-hyphens:manual}}
+@media (max-width:600px){.art__head h1{hyphens:auto;-webkit-hyphens:auto}}
+.slide>.vis{display:none}

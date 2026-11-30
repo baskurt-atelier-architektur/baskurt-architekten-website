@@ -32,7 +32,7 @@ SERVICES = [
  {
   'slug': 'nutzungsaenderung', 'nav': 'Nutzungsänderung', 'tag': 'SCHWERPUNKT',
   'h1': 'Nutzungsänderung beantragen – mit Architekt.',
-  'title': 'Nutzungsänderung beantragen | Architekt für Bauantrag & Umbau | Başkurt',
+  'title': 'Nutzungsänderung beantragen | Architekt in NRW | Başkurt',
   'meta': 'Nutzungsänderung mit Architekt: Laden zu Kosmetikstudio, Büro zu Wohnung, Gewerbe zu Boardinghouse. Prüfung, Bauantrag und Umbau – über 20 Nutzungsänderungen geplant.',
   'lead': 'Aus dem Laden wird ein Kosmetikstudio, aus dem Büro eine Wohnung, aus der Halle eine Werkstatt. Sobald sich die Nutzung ändert, braucht es in der Regel eine Baugenehmigung. Wir prüfen, was genehmigungsfähig ist, und stellen den Antrag als bauvorlageberechtigte Architekten.',
   'card': 'Kosmetikstudio, Praxis, Gastronomie, Werkstatt, Hotel, Wohnen oder Boardinghouse – vom ersten Check bis zur Genehmigung.',
@@ -71,7 +71,7 @@ SERVICES = [
  {
   'slug': 'neubau', 'nav': 'Neubau', 'tag': 'NEUBAU WOHNEN',
   'h1': 'Neubau planen: Einfamilienhaus und Mehrfamilienhaus.',
-  'title': 'Architekt Neubau | Einfamilienhaus & Mehrfamilienhaus planen | Başkurt',
+  'title': 'Architekt Neubau | EFH & Mehrfamilienhaus planen | Başkurt',
   'meta': 'Neubau mit Architekt: Einfamilienhaus, Mehrfamilienhaus, Nachverdichtung und Bebauung in zweiter Reihe – von Entwurf und Bauantrag bis zur Bauleitung.',
   'lead': 'Vom Einfamilienhaus bis zum Mehrfamilienhaus mit 20 und mehr Wohnungen: Wir entwickeln Entwürfe, die auf dem Grundstück genehmigt werden können und sich wirtschaftlich bauen lassen – und begleiten sie bis zur Schlüsselübergabe.',
   'card': 'Einfamilienhaus, Mehrfamilienhaus, Nachverdichtung und zweite Reihe – genehmigungsfähig und wirtschaftlich geplant.',
@@ -154,7 +154,7 @@ SERVICES = [
  {
   'slug': 'bauvoranfrage', 'nav': 'Bauvoranfrage & Projektentwicklung', 'tag': 'PROJEKTENTWICKLUNG',
   'h1': 'Projektentwicklung und Bauvoranfrage.',
-  'title': 'Bauvoranfrage & Machbarkeitsstudie | Projektentwicklung mit Architekt | Başkurt',
+  'title': 'Bauvoranfrage & Machbarkeitsstudie vom Architekten | Başkurt',
   'meta': 'Bauvoranfrage und Machbarkeitsstudie vom Architekten: Grundstück prüfen, Varianten entwickeln, Genehmigungsfähigkeit klären – Grundlage für Kauf, Finanzierung und Planung.',
   'lead': 'Bevor Sie kaufen, finanzieren oder in die volle Planung gehen, sollte klar sein, was gebaut werden darf. Wir entwickeln Varianten, rechnen Flächen und klären die entscheidenden Fragen per Bauvoranfrage mit der Behörde.',
   'card': 'Machbarkeit, Varianten und Bauvoranfrage – Sicherheit vor Kauf, Finanzierung und Planung.',
@@ -181,7 +181,7 @@ SERVICES = [
  {
   'slug': 'bauantrag', 'nav': 'Bauantrag & Genehmigung', 'tag': 'GENEHMIGUNG',
   'h1': 'Bauantrag und Genehmigungsplanung.',
-  'title': 'Architekt für Bauantrag in NRW | Genehmigungsplanung & Legalisierung | Başkurt',
+  'title': 'Bauantrag vom Architekten | Genehmigungsplanung NRW | Başkurt',
   'meta': 'Bauantrag vom Architekten: vollständige Bauvorlagen, Nachweise, Abstimmung mit der Bauaufsicht und nachträgliche Genehmigung – für Neubau, Umbau und Nutzungsänderung.',
   'lead': 'Ein Bauantrag ist mehr als Zeichnungen. Lageplan, Berechnungen, Nachweise, Formulare und Stellungnahmen müssen zusammenpassen. Wir stellen vollständige Anträge, stimmen sie vorab ab und begleiten das Verfahren bis zur Genehmigung.',
   'card': 'Vollständige Bauvorlagen, Abstimmung mit der Bauaufsicht und Legalisierung im Bestand.',
@@ -208,7 +208,7 @@ SERVICES = [
  {
   'slug': 'aufteilungsplan', 'nav': 'Aufteilungsplan', 'tag': 'WEG · ABGESCHLOSSENHEIT',
   'h1': 'Aufteilungsplan und Abgeschlossenheitsbescheinigung.',
-  'title': 'Aufteilungsplan erstellen lassen | Abgeschlossenheitsbescheinigung NRW | Başkurt',
+  'title': 'Aufteilungsplan & Abgeschlossenheitsbescheinigung | Başkurt',
   'meta': 'Aufteilungsplan und Antrag auf Abgeschlossenheitsbescheinigung vom Architekten: Wohnungseigentum nach WEG bilden, Sondereigentum und Gemeinschaftseigentum klar planen.',
   'lead': 'Wer ein Mehrfamilienhaus in Eigentumswohnungen aufteilen will, braucht einen Aufteilungsplan und eine Abgeschlossenheitsbescheinigung. Wir erstellen die Pläne, kennzeichnen Sonder- und Gemeinschaftseigentum eindeutig und beantragen die Bescheinigung bei der Behörde.',
   'card': 'Wohnungseigentum bilden: Aufteilungspläne, Nummerierung und Antrag auf Abgeschlossenheitsbescheinigung.',
@@ -238,8 +238,8 @@ SERVICES = [
  {
   'slug': 'innenarchitektur', 'nav': 'Innenarchitektur', 'tag': 'INNENRAUM',
   'h1': 'Innenarchitektur – vom Konzept bis zur Fertigstellung.',
-  'title': 'Innenarchitektur vom Architekten | Planung, Materialauswahl & Ausführung in NRW | Başkurt',
-  'meta': 'Innenarchitektur vom Architekten: Raumkonzept, Materialauswahl, Licht, Einbaumöbel und Ausführungsplanung bis zur Fertigstellung – für Wohnhäuser, Gastronomie, Praxen und Festsäle.',
+  'title': 'Innenarchitektur vom Architekten in NRW | Başkurt',
+  'meta': 'Innenarchitektur vom Architekten: Raumkonzept, Material, Licht, Einbaumöbel und Ausführungsplanung – für Wohnhäuser, Gastronomie, Praxen und Festsäle.',
   'lead': 'Ein Haus ist erst fertig, wenn auch die Räume stimmen. Wir planen Innenräume aus einer Hand mit der Architektur: Raumkonzept, Materialauswahl, Licht und Einbauten – bis zur fertigen Ausführungsplanung und Fertigstellung.',
   'card': 'Raumkonzept, Materialauswahl, Licht und Einbauten – für Wohnhäuser, Gastronomie, Praxen und Festsäle.',
   'intro': [
@@ -267,7 +267,7 @@ SERVICES = [
  {
   'slug': 'bauleitung', 'nav': 'Bauleitung', 'tag': 'BAULEITUNG',
   'h1': 'Bauleitung und Objektüberwachung.',
-  'title': 'Bauleitung durch Architekten | Objektüberwachung auch als Monatspauschale | Başkurt',
+  'title': 'Bauleitung & Objektüberwachung, auch pauschal | Başkurt',
   'meta': 'Bauleitung und Objektüberwachung (LPH 8) für Bauherren, Bauträger und Generalunternehmer: Koordination der Gewerke, Qualitätskontrolle, Abnahme – auch als Monatspauschale.',
   'lead': 'Auf der Baustelle entscheidet sich, ob die Planung funktioniert. Wir koordinieren die Gewerke, kontrollieren Qualität und Termine und dokumentieren den Baufortschritt – für private Bauherren genauso wie für Bauträger und Generalunternehmer.',
   'card': 'Koordination, Qualität, Termine und Abnahme – für Bauherren, Bauträger und GU, auch als Monatspauschale.',
@@ -305,8 +305,8 @@ SERVICES = [
  {
   'slug': 'gefoerderter-wohnungsbau-nrw', 'nav': 'Geförderter Wohnungsbau', 'tag': 'FÖRDERUNG',
   'h1': 'Öffentlich geförderter Wohnungsbau.',
-  'title': 'Geförderter Wohnungsbau NRW | Architekt für Planung & Antrag | Başkurt',
-  'meta': 'Öffentlich geförderter Wohnungsbau in NRW: Planung nach Förderrichtlinie, Wohnflächen, Barrierefreiheit, Bauantrag und Bauleitung – Projekte in Dortmund, Ennepetal und Ascheberg.',
+  'title': 'Geförderter Wohnungsbau NRW | Architekt | Başkurt',
+  'meta': 'Geförderter Wohnungsbau in NRW: Planung nach Förderrichtlinie, Barrierefreiheit, Bauantrag und Bauleitung – Projekte in Dortmund, Ennepetal und Ascheberg.',
   'lead': 'Die öffentliche Wohnraumförderung NRW unterstützt den Neubau von Mietwohnungen mit zinsgünstigen Darlehen und Tilgungsnachlässen. Damit die Förderung greift, muss die Planung die Vorgaben der Förderrichtlinie von Anfang an erfüllen.',
   'card': 'Planung nach Förderrichtlinie, Abstimmung mit der Bewilligungsbehörde, Bauantrag und Bauleitung.',
   'intro': [
@@ -351,8 +351,8 @@ PROJECTS = [
   'key': 'ennepetal', 'sec': 'ennepetal-6', 'slug': 'mehrfamilienhaus-ennepetal',
   'name': 'Mehrfamilienhaus mit 24 Wohnungen', 'city': 'Ennepetal', 'kind': 'Neubau Wohnen',
   'cats': ['neubau', 'gefoerdert', 'projektentwicklung'], 'status': 'BAUVORBESCHEID POSITIV',
-  'title': 'Mehrfamilienhaus mit 24 Wohnungen, Ennepetal | Başkurt Architekten',
-  'meta': 'Neubau eines Mehrfamilienhauses mit 24 Wohnungen, 1.487 m² Wohnfläche, 12 Pkw- und 48 Fahrradstellplätzen in Ennepetal – vorgestellt im Ausschuss für Stadtentwicklung, positiver Bauvorbescheid.',
+  'title': 'Mehrfamilienhaus mit 24 Wohnungen, Ennepetal | Başkurt',
+  'meta': 'Mehrfamilienhaus mit 24 Wohnungen und 1.487 m² Wohnfläche in Ennepetal – vorgestellt im Ausschuss für Stadtentwicklung, positiver Bauvorbescheid.',
   'teaser': '24 Wohnungen anstelle einer Gewerbebrache – vorgestellt im Ausschuss für Stadtentwicklung.',
   'facts': [('Nutzung', 'Wohnungsbau, Neubau'), ('Wohnungen', '24 Wohneinheiten'), ('Wohnfläche', 'ca. 1.487 m²'), ('Stellplätze', '12 Pkw · 48 Fahrräder'), ('Grundstück', 'Bestehende Gewerbebauten werden abgebrochen'), ('Ergebnis', 'Positiver Bauvorbescheid, Planung auf 24 Wohnungen weiterentwickelt'), ('Leistung', 'Projektübernahme, Entwurf, Bauvoranfrage, Genehmigungsplanung')],
   'big': ('24', 'Wohneinheiten'),
@@ -412,7 +412,7 @@ PROJECTS = [
   'key': 'huenxe', 'sec': 'huenxe-6', 'slug': 'umbau-einfamilienhaus-huenxe',
   'name': 'Umbau & Erweiterung Einfamilienhaus', 'city': 'Hünxe', 'kind': 'Umbau & Anbau',
   'cats': ['bestand', 'bauleitung'], 'status': 'IN AUSFÜHRUNG',
-  'title': 'Umbau und Erweiterung Einfamilienhaus, Hünxe | Bauleitung | Başkurt',
+  'title': 'Umbau & Erweiterung Einfamilienhaus, Hünxe | Başkurt',
   'meta': 'Umbau und Erweiterung eines Einfamilienhauses in Hünxe: rund 127 m² Erweiterung am Bestand, Ausschreibung, Vergabe und Bauleitung (LPH 6–8).',
   'teaser': 'Ausschreibung, Vergabe und Bauleitung bis zur Fertigstellung.',
   'facts': [('Bestand', 'ca. 174 m²'), ('Erweiterung', 'ca. 127 m²'), ('Status', 'In Ausführung'), ('Leistung', 'LPH 6–8: Ausschreibung, Vergabe, Bauleitung')],
@@ -442,8 +442,8 @@ PROJECTS = [
   'key': 'bottrop', 'sec': None, 'slug': 'mehrfamilienhaus-bottrop',
   'name': 'Mehrfamilienhaus mit 16 Wohnungen', 'city': 'Bottrop', 'kind': 'Neubau Wohnen',
   'cats': ['neubau', 'projektentwicklung'], 'status': 'BEI DER STADT VORGESTELLT',
-  'title': 'Mehrfamilienhaus mit 16 Wohnungen und Tiefgarage, Bottrop | Başkurt Architekten',
-  'meta': 'Neubau eines Mehrfamilienhauses mit 16 Wohnungen, rund 1.026 m² Wohnfläche und Tiefgarage in Bottrop – zwei Vollgeschosse und Staffelgeschoss, im Vorgespräch bei der Stadt vorgestellt.',
+  'title': 'Mehrfamilienhaus, 16 Wohnungen + Tiefgarage, Bottrop | Başkurt',
+  'meta': 'Mehrfamilienhaus mit 16 Wohnungen, rund 1.026 m² Wohnfläche und Tiefgarage in Bottrop – zwei Vollgeschosse plus Staffelgeschoss, bei der Stadt vorgestellt.',
   'teaser': '16 Wohnungen mit Tiefgarage – vor Ort bei der Stadt präsentiert.',
   'facts': [('Nutzung', 'Wohnungsbau, Neubau'), ('Wohnungen', '16 Wohneinheiten'), ('Wohnfläche', 'ca. 1.026 m²'), ('Baukörper', 'Zwei Vollgeschosse und Staffelgeschoss'), ('Parken', 'Tiefgarage mit Rampe'), ('Stand', 'Im Vorgespräch bei der Stadt vorgestellt'), ('Leistung', 'Entwurf, Wohnflächen- und Kennwertermittlung, Abstimmung mit der Stadt')],
   'big': ('16', 'Wohneinheiten'),
@@ -457,8 +457,8 @@ PROJECTS = [
   'key': 'efh', 'sec': None, 'slug': 'einfamilienhaus-innenarchitektur',
   'name': 'Einfamilienhaus mit Galerie', 'city': '', 'kind': 'Neubau & Innenarchitektur',
   'cats': ['neubau', 'innen'], 'status': 'ENTWURFSPLANUNG',
-  'title': 'Einfamilienhaus mit Galerie | Architektur & Innenarchitektur | Başkurt',
-  'meta': 'Einfamilienhaus mit zweigeschossigem Wohnraum, Galerie, Kamin und Küche in dunklem Holz – Architektur und Innenarchitektur aus einer Hand, vom Entwurf bis zur Materialauswahl.',
+  'title': 'Einfamilienhaus mit Galerie | Innenarchitektur | Başkurt',
+  'meta': 'Einfamilienhaus mit zweigeschossigem Wohnraum, Galerie und Kamin – Architektur und Innenarchitektur aus einer Hand, vom Entwurf bis zur Materialauswahl.',
   'teaser': 'Das ganze Haus geplant – mit Galerie, Kamin und Innenarchitektur.',
   'facts': [('Nutzung', 'Einfamilienhaus'), ('Räume', 'Wohnen mit Galerie, Küche, Entree'), ('Material', 'Naturstein, dunkles Holz, heller Putz'), ('Leistung', 'Entwurf, Innenarchitektur, Materialauswahl, Visualisierung')],
   'big': ('2', 'Geschosse offen'),
@@ -472,8 +472,8 @@ PROJECTS = [
   'key': 'saal', 'sec': None, 'slug': 'innenarchitektur-festsaal',
   'name': 'Innenarchitektur Festsaal', 'city': '', 'kind': 'Innenarchitektur',
   'cats': ['innen', 'gewerbe'], 'status': 'INNENRAUMKONZEPT',
-  'title': 'Innenarchitektur Festsaal & Hochzeitssaal | Raumkonzept, Licht & Material | Başkurt',
-  'meta': 'Innenarchitektur für einen Hochzeits- und Festsaal: Mittelgang, Brauttisch, Bar und Buffet, Fotowand, Lichtvoute und Kronleuchter – Raumkonzept, Licht und Material aus einer Hand.',
+  'title': 'Innenarchitektur Festsaal & Hochzeitssaal | Başkurt',
+  'meta': 'Innenarchitektur für einen Hochzeits- und Festsaal: Brauttisch, Bar und Buffet, Fotowand, Lichtvoute und Kronleuchter – Raumkonzept, Licht und Material aus einer Hand.',
   'teaser': 'Sechs Bereiche, ein Konzept: Saal, Brauttisch, Bar, Buffet und Fotowand.',
   'facts': [('Nutzung', 'Hochzeits- und Festsaal'), ('Bereiche', 'Saal, Brauttisch, DJ, Bar, Buffet, Fotowand'), ('Licht', 'Lichtvoute, Kronleuchter, Lichterketten, Wandleuchten'), ('Leistung', 'Raumkonzept, Licht, Material, Visualisierung')],
   'big': ('6', 'Raumbereiche'),
@@ -488,8 +488,8 @@ PROJECTS = [
 # Ortsseiten (bestehende URLs, Ranking bleibt erhalten)
 LOCAL = [
  {'slug': 'nutzungsaenderung-gastronomie', 'h1': 'Nutzungsänderung für Gastronomie, Restaurant und Café.', 'tag': 'GASTRONOMIE · NRW',
-  'title': 'Nutzungsänderung Gastronomie | Restaurant, Café & Imbiss genehmigen | Başkurt',
-  'meta': 'Nutzungsänderung für Gastronomie in NRW: aus Laden oder Büro wird Restaurant, Café, Imbiss oder Bar. Stellplätze, Lüftung, Schallschutz, Brandschutz, Bauantrag – auch für Franchise mit mehreren Standorten.',
+  'title': 'Nutzungsänderung Gastronomie: Café, Imbiss | Başkurt',
+  'meta': 'Nutzungsänderung für Gastronomie in NRW: aus Laden oder Büro wird Restaurant, Café oder Imbiss. Stellplätze, Lüftung, Brandschutz, Bauantrag – auch für Franchise.',
   'lead': 'Aus dem Ladenlokal wird ein Restaurant, aus dem Büro ein Café, aus der Halle ein Event-Standort. Gastronomie gehört zu den anspruchsvollsten Nutzungsänderungen – wir planen sie so, dass Eröffnungstermin und Genehmigung zusammenpassen.',
   'body': 'Bei Gastronomie fragt die Bauaufsicht genauer nach als bei fast jeder anderen Nutzung: Mehr Gäste bedeuten mehr Stellplätze, andere Rettungswege, Schallschutz zur Nachbarschaft, Abluft der Küche, Toiletten und häufig einen Fettabscheider nach der Entwässerungssatzung. Wir prüfen vor dem Mietvertrag, ob der Standort funktioniert, und stellen danach einen vollständigen Bauantrag.',
   'extra': [
@@ -503,8 +503,8 @@ LOCAL = [
   ],
   'service': 'nutzungsaenderung', 'projects': ['saal', 'essen'], 'img': 'saal-5'},
  {'slug': 'nutzungsaenderung-kosmetikstudio', 'h1': 'Nutzungsänderung für Kosmetik-, Beauty- und Nagelstudio.', 'tag': 'KOSMETIK · BEAUTY · PRAXIS',
-  'title': 'Nutzungsänderung Kosmetikstudio | Beauty- & Nagelstudio genehmigen | Başkurt',
-  'meta': 'Nutzungsänderung für Kosmetikstudio, Beautystudio, Nagelstudio oder Praxis: Was die Bauaufsicht in NRW verlangt, welche Unterlagen nötig sind und wie Sie Zeit sparen. Architekt AKNW.',
+  'title': 'Nutzungsänderung Kosmetik- & Nagelstudio | Başkurt',
+  'meta': 'Nutzungsänderung für Kosmetik-, Nagelstudio oder Praxis: Was die Bauaufsicht in NRW verlangt, welche Unterlagen nötig sind und wie Sie Zeit sparen.',
   'lead': 'Aus dem Ladenlokal oder Büro wird ein Kosmetik-, Beauty- oder Nagelstudio. Wir haben mehrere solcher Umnutzungen geplant und wissen, worauf die Bauaufsicht achtet – damit Sie zügig eröffnen können.',
   'body': 'Für ein Studio ändern sich die Anforderungen an den Raum: Behandlungsräume, Lüftung, Hygiene, Sanitär, Barrierefreiheit für Kundschaft und oft der Stellplatznachweis. Wir prüfen den Bestand und die Genehmigungslage, klären offene Punkte vorab mit der Stadt und reichen einen vollständigen Antrag ein. Auch Werbeanlagen an der Fassade können genehmigungspflichtig sein – wir denken sie gleich mit.',
   'extra': [
@@ -518,19 +518,19 @@ LOCAL = [
   ],
   'service': 'nutzungsaenderung', 'projects': ['essen', 'unna'], 'img': 'essen-1', 'pos': '100% 50%'},
  {'slug': 'nutzungsaenderung-dortmund', 'h1': 'Nutzungsänderung in Dortmund.', 'tag': 'DORTMUND',
-  'title': 'Nutzungsänderung Dortmund | Architekt für Genehmigung & Umbau | Başkurt',
+  'title': 'Nutzungsänderung Dortmund | Architekt | Başkurt',
   'meta': 'Nutzungsänderung in Dortmund: Laden zu Kosmetikstudio, Büro zu Wohnen, Lager zu Werkstatt. Prüfung, Bauantrag und Abstimmung mit der Bauordnung Dortmund.',
   'lead': 'Ein leerstehendes Büro, ein Ladenlokal für ein Kosmetikstudio, eine Halle für eine Werkstatt: Wer in Dortmund die Nutzung ändert, braucht meist eine Baugenehmigung. Wir klären früh, ob Ihr Vorhaben genehmigungsfähig ist, und stellen den Bauantrag bei der Bauordnung Dortmund.',
   'body': 'Unser Büro liegt in Waltrop, direkt an der Dortmunder Stadtgrenze. In Dortmund planen wir unter anderem ein gefördertes Mehrfamilienhaus in zweiter Reihe und begleiten einen Bauantrag für ein Einfamilienhaus. Für Nutzungsänderungen prüfen wir Planungsrecht, Stellplatzsatzung der Stadt Dortmund, Brandschutz und Bestand – und sagen Ihnen vor Kauf oder Mietvertrag, worauf es ankommt.',
   'service': 'nutzungsaenderung', 'projects': ['dortmund']},
  {'slug': 'nutzungsaenderung-essen', 'h1': 'Nutzungsänderung in Essen.', 'tag': 'ESSEN',
-  'title': 'Nutzungsänderung Essen | Architekt für Genehmigung & Umbau | Başkurt',
+  'title': 'Nutzungsänderung Essen | Architekt | Başkurt',
   'meta': 'Nutzungsänderung in Essen: Büro zu Wohnen, Gewerbe zu Boardinghouse, Laden zu Praxis oder Studio. Prüfung, Bauantrag und Abstimmung mit der Bauaufsicht Essen.',
   'lead': 'Aus Büro wird Wohnen, aus Gewerbe ein Boardinghouse, aus dem Laden eine Praxis oder ein Studio. Wir prüfen, ob und unter welchen Bedingungen Ihre neue Nutzung in Essen genehmigungsfähig ist, und stellen den Bauantrag.',
   'body': 'In Essen planen wir die Nutzungsänderung eines Bürogebäudes von 1972 zu einem Boardinghouse mit 56 Gästezimmern. Die Erfahrung aus diesem Projekt – Brandschutz, Rettungswege, Stellplätze, Barrierefreiheit im Bestand – nutzen wir auch für kleinere Vorhaben, vom Ladenlokal bis zur Büroetage.',
   'service': 'nutzungsaenderung', 'projects': ['essen']},
  {'slug': 'buero-zu-wohnung-umbauen', 'h1': 'Büro zu Wohnung umbauen.', 'tag': 'BÜRO ZU WOHNEN',
-  'title': 'Büro zu Wohnung umbauen | Nutzungsänderung mit Architekt | Başkurt',
+  'title': 'Büro zu Wohnung umbauen | Nutzungsänderung | Başkurt',
   'meta': 'Büro in Wohnungen umbauen: Planungsrecht, Belichtung, Brandschutz, Schallschutz und Stellplätze prüfen – Nutzungsänderung bis zum Bauantrag, mit Blick auf Förderung.',
   'lead': 'Leerstehende Büroflächen sind eine große Chance für neuen Wohnraum. Ob sich der Umbau rechnet und genehmigt werden kann, entscheidet sich an wenigen Punkten – die wir zuerst prüfen.',
   'body': 'Wer Büroflächen zu Wohnungen umbaut, ändert die Nutzung und braucht in der Regel eine Baugenehmigung. Für Wohnungen gelten andere Anforderungen als für Büros: an Rettungswege, Schallschutz zwischen den Einheiten, Belichtung und Raumtiefen, Stellplätze und Spielflächen. Wo Wohnen planungsrechtlich bisher nicht vorgesehen ist, können Befreiungen oder die Sonderregelungen des Baugesetzbuchs helfen. Förderprogramme für den Umbau von Gewerbe zu Wohnen prüfen wir projektbezogen.',
@@ -572,8 +572,8 @@ CHECKS = [
   'note': 'Ergebnis als PDF 3 Werktage nach Zahlungseingang. Festpreise inkl. MwSt. Bei Beauftragung der Planung voll angerechnet.'},
  {'name': 'Gebäude-Check', 'price': '990 €', 'for': 'Für Eigentümer und Investoren im Bestand',
   'items': ['Baurecht und Genehmigungsfähigkeit der neuen Nutzung', 'Machbarkeit von Umnutzung, Anbau oder Aufstockung', 'Kostenrahmen', 'Förder-Check (KfW und Wohnraumförderung NRW)', 'PDF-Bericht und Ergebnistermin mit dem Architekten'],
-  'tiers': [('Gebäude-Check', '990 € Festpreis inkl. MwSt.')],
-  'note': 'Ergebnis als PDF 5 Werktage nach Zahlungseingang. Bei Beauftragung der Planung voll angerechnet.'},
+  'tiers': [('Gebäude-Check', '990 €')],
+  'note': 'Festpreis inkl. MwSt. Ergebnis als PDF 5 Werktage nach Zahlungseingang. Bei Beauftragung der Planung voll angerechnet.'},
 ]
 
 # Wissen / Journal – Fachbeiträge (SEO und KI-Suche). Neueste zuerst.
@@ -581,7 +581,8 @@ JOURNAL = [
  {
   'slug': 'ki-in-der-architektur', 'tag': 'DIGITAL · KI', 'date': '2026-11-29', 'date_h': '29.11.2026',
   'title': 'KI in der Architektur: Was sie im Planungsbüro heute schon leistet – und was nicht',
-  'meta': 'KI und Digitalisierung im Architekturbüro: Grundstücksprüfung per Adresse in 3D, vorausgefüllte Bauantragsformulare, digitale Bauherren-Fragebögen. Was Bauherren davon haben und wo der Architekt unverzichtbar bleibt.',
+  'seo': 'KI in der Architektur: Was sie heute leistet | Başkurt',
+  'meta': 'KI im Architekturbüro: Grundstück per Adresse in 3D prüfen, Bauantragsformulare vorausfüllen. Was Bauherren davon haben und wo der Architekt nötig bleibt.',
   'teaser': 'Grundstück per Adresse in 3D prüfen, Formulare vorausfüllen, Unterlagen digital sammeln: Wie wir KI im Atelier einsetzen – und warum Prüfung und Unterschrift beim Architekten bleiben.',
   'body': [
    ('Weniger Abtippen, mehr Planung', ['Ein großer Teil der Arbeit an einem Bauantrag ist Routine: Daten aus Unterlagen übertragen, Formulare ausfüllen, Flurstücke und Planungsrecht nachschlagen. Genau hier hilft Software mit künstlicher Intelligenz. Sie übernimmt Abtippen und Recherche – die fachliche Prüfung, die Entscheidung und die Unterschrift bleiben beim Architekten.']),
@@ -595,7 +596,8 @@ JOURNAL = [
  {
   'slug': 'bau-turbo-246e-baugb', 'tag': 'BAURECHT', 'date': '2026-11-29', 'date_h': '29.11.2026',
   'title': 'Bau-Turbo nach § 246e BauGB: Was er für Ihr Grundstück bedeutet',
-  'meta': 'Bau-Turbo § 246e BauGB einfach erklärt: seit 30.10.2025 in Kraft, befristet bis 31.12.2030, Zustimmung der Gemeinde nötig. Was das für Wohnungsbau, Aufstockung und Umnutzung heißt.',
+  'seo': 'Bau-Turbo § 246e BauGB: Was er bedeutet | Başkurt',
+  'meta': 'Bau-Turbo § 246e BauGB erklärt: in Kraft seit 30.10.2025, befristet bis 2030, Gemeinde muss zustimmen. Was das für Wohnungsbau, Aufstockung und Umnutzung heißt.',
   'teaser': 'Seit Oktober 2025 dürfen Städte für Wohnungsbau vom Planungsrecht abweichen – befristet bis 2030. Was das für Grundstücke und Bestandsgebäude bedeutet.',
   'body': [
    ('Was ist der Bau-Turbo?', ['Der sogenannte Bau-Turbo ist der neue § 246e des Baugesetzbuchs. Er ist Teil des Gesetzes zur Beschleunigung des Wohnungsbaus und zur Wohnraumsicherung und gilt seit dem 30. Oktober 2025.', 'Die Regel ist eine Experimentierklausel und befristet bis zum 31. Dezember 2030. Danach soll sie ausgewertet werden.']),
@@ -609,7 +611,8 @@ JOURNAL = [
  {
   'slug': 'nutzungsaenderung-nrw-bauantrag', 'tag': 'NUTZUNGSÄNDERUNG', 'date': '2026-11-29', 'date_h': '29.11.2026',
   'title': 'Nutzungsänderung in NRW: Wann brauche ich einen Bauantrag?',
-  'meta': 'Nutzungsänderung in NRW: Wann ist sie verfahrensfrei, wann braucht es einen Bauantrag nach BauO NRW 2018? Beispiele Kosmetikstudio, Büro zu Wohnung, Werkstatt – mit Checkliste.',
+  'seo': 'Nutzungsänderung NRW: Wann ein Bauantrag nötig ist | Başkurt',
+  'meta': 'Nutzungsänderung in NRW: Wann ist sie verfahrensfrei, wann braucht es einen Bauantrag nach BauO NRW? Beispiele Kosmetikstudio, Büro zu Wohnung – mit Checkliste.',
   'teaser': 'Aus dem Laden wird ein Studio, aus dem Büro eine Wohnung: Was die Landesbauordnung NRW verlangt und wie Sie Zeit sparen.',
   'body': [
    ('Was ist eine Nutzungsänderung?', ['Eine Nutzungsänderung liegt vor, wenn Räume anders genutzt werden als zuletzt genehmigt – auch dann, wenn gar nicht umgebaut wird. Typische Beispiele: Laden zu Kosmetikstudio, Büro zu Wohnung, Lager zu Werkstatt, Bürogebäude zu Boardinghouse.']),
@@ -623,6 +626,7 @@ JOURNAL = [
  {
   'slug': 'aufteilungsplan-abgeschlossenheitsbescheinigung', 'tag': 'WOHNUNGSEIGENTUM', 'date': '2026-11-29', 'date_h': '29.11.2026',
   'title': 'Aufteilungsplan und Abgeschlossenheitsbescheinigung: So teilen Sie ein Haus in Eigentumswohnungen',
+  'seo': 'Aufteilungsplan & Abgeschlossenheit erklärt | Başkurt',
   'meta': 'Aufteilungsplan nach § 7 Abs. 4 WEG und Abgeschlossenheitsbescheinigung: was hinein gehört, wie Stellplätze Sondereigentum werden und wie der Ablauf bis zum Grundbuch ist.',
   'teaser': 'Wer ein Mehrfamilienhaus in Eigentumswohnungen aufteilen will, braucht zwei Dinge vom Architekten und der Baubehörde. Ein Überblick.',
   'body': [

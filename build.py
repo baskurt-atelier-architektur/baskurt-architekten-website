@@ -308,8 +308,8 @@ def build_home():
 {sec_about_teaser()}
 {sec_journal_teaser()}
 {sec_cta()}'''
-    page('/', 'Architekt in NRW | Neubau, Nutzungsänderung, Bauantrag & Innenarchitektur | Başkurt',
-         'Architekt AKNW aus Waltrop für NRW und deutschlandweit: Neubau, Umbau, Nutzungsänderung, Bauantrag, Innenarchitektur und Bauleitung. Über 20 Nutzungsänderungen, 50+ Bauanträge, 80+ Wohneinheiten in der Bauleitung.',
+    page('/', 'Architekt in Waltrop & NRW | Başkurt – Atelier für Architektur',
+         'Architekt AKNW aus Waltrop: Neubau, Umbau, Nutzungsänderung, Bauantrag, Innenarchitektur und Bauleitung in NRW. Über 50 Bauanträge, 80+ Wohneinheiten in der Bauleitung.',
          body, '/', ld=[{"@context": "https://schema.org", "@type": "WebSite", "name": SITE['name'], "url": D + "/", "inLanguage": "de-DE"}])
 
 def sec_services_index():
@@ -367,7 +367,7 @@ def build_services_index():
  <p class="note rv">Wir arbeiten nach den Leistungsphasen der HOAI – vom kompletten Auftrag bis zu einzelnen Phasen wie Bauantrag oder Bauleitung.</p></div></section>
 {checks_band()}
 {sec_cta()}'''
-    page(path, 'Leistungen Architekt | Nutzungsänderung, Bauantrag, Neubau, Bauleitung | Başkurt',
+    page(path, 'Leistungen: Nutzungsänderung, Bauantrag, Bauleitung | Başkurt',
          'Leistungen von Başkurt – Atelier für Architektur: Nutzungsänderung, Neubau, Umbau und Anbau, Gewerbe, Bauvoranfrage, Bauantrag, Bauleitung und geförderter Wohnungsbau.',
          body, '/leistungen', ld=[crumbs_ld([("Start", "/"), ("Leistungen", path)])])
 
@@ -427,14 +427,14 @@ def build_projects_index():
     cards = ''.join(proj_card(p) for p in PROJECTS)
     refs = ''.join(f'<a class="pcard rv" href="{u("/bauleitung")}#{k}"><div class="pcard__img">{img(k + "-1", "(max-width: 900px) 100vw, 40vw")}<span class="pcard__st label">{e(st)}</span><span class="pcard__vis mono">Foto</span></div><div class="pcard__body"><span class="pcard__meta mono">{e(m)}</span><h3>{e(t)}</h3><p>{e(x)}</p></div></a>' for k, st, m, t, x in [("schwerte", "KURZ VOR FERTIGSTELLUNG", "SCHWERTE · BAULEITUNG", "Mehrfamilienhaus mit 8 Wohneinheiten", "Bauleitung bis zur Übergabe – Wohnungen ausgebaut, Außenanlagen in Arbeit."), ("ascheberg", "IM ROHBAU", "ASCHEBERG · BAULEITUNG", "Zwei Nachbarhäuser, je 12 Wohneinheiten", "Öffentlich geförderter Wohnungsbau, zwei Häuser parallel. Bauleitung durch uns.")])
     body = f'''<section class="phead"><div class="wrap">{crumbs_html([("Start", "/"), ("Projekte", path)])}
- {label("PROJEKTE")}<h1 class="line">Projekte von Essen bis Fehmarn.</h1>
+ {label("PROJEKTE")}<h1 class="line">Projekte von <span class="nw">Essen</span> bis <span class="nw">Fehmarn.</span></h1>
  <p class="lead">Nutzungsänderungen, geförderter Wohnungsbau, Gewerbe und Umbauten im Bestand – mit Status und Leistungsumfang. Alle Visualisierungen sind als solche gekennzeichnet.</p></div></section>
 <section class="band"><div class="wrap"><div class="chips rv" role="group" aria-label="Projekte filtern">{fb}</div>
  <div class="pgrid pgrid--3" id="plist">{cards}</div>
  <div class="head rv" style="margin-top:96px">{label("WEITERE REFERENZEN · BAULEITUNG")}<h2>Auf der Baustelle.</h2></div><div class="pgrid pgrid--3">{refs}</div>
  <p class="note rv">Dazu kommen über 20 Nutzungsänderungen, von Kosmetik- und Beautystudios über Friseursalons bis zu Werkstätten, sowie Bauanträge für Einfamilienhäuser. Diese Projekte zeigen wir aus Rücksicht auf unsere Bauherren nicht einzeln.</p></div></section>
 {sec_cta("Sie planen ein ähnliches Projekt?")}'''
-    page(path, 'Projekte | Nutzungsänderung, Wohnungsbau & Gewerbe | Başkurt Architekten',
+    page(path, 'Projekte: Wohnungsbau, Gewerbe, Umbau | Başkurt',
          'Projekte von Başkurt – Atelier für Architektur: Boardinghouse Essen, geförderte Mehrfamilienhäuser in Dortmund und Ennepetal, Bürogebäude Unna, Umbau Hünxe und Fehmarn.',
          body, '/projekte', ld=[crumbs_ld([("Start", "/"), ("Projekte", path)])])
 
@@ -516,7 +516,7 @@ def build_checks():
   <button class="btn btn--dark" type="submit"><span>Kostenpflichtig bestellen</span>{arrow()}</button>
   <p class="form__msg mono" role="status"></p></form></div></section>
 {sec_cta()}'''
-    page(path, 'Grundstücks-Check & Gebäude-Check | Baurecht prüfen zum Festpreis | Başkurt',
+    page(path, 'Grundstücks-Check & Gebäude-Check zum Festpreis | Başkurt',
          'Grundstücks-Check ab 149 € und Gebäude-Check für 990 €: Baurecht, Bebaubarkeit, Nutzungsänderung und Förderung prüfen – vom Architekten, Ergebnis in 3 bis 5 Werktagen.',
          body, '/grundstucks-check', ld=[crumbs_ld([("Start", "/"), ("Checks", path)]), faq_ld(faq)])
 
@@ -544,12 +544,12 @@ def build_about():
   {btn("Projekt anfragen", u("/kontakt"), "light")}</aside>
  <div class="about__txt">{''.join(f'<div class="rv"><h3>{e(h)}</h3><p>{e(x)}</p></div>' for h, x in zip(["Schwerpunkt", "Arbeitsweise", "Planung und Baustelle", "Digital"], ABOUT["paras"]))}</div></div></section>
 <section class="band band--paper"><div class="wrap"><div class="head rv">{label("HALTUNG")}<h2>Wie wir arbeiten.</h2></div><div class="chks chks--3">{vals}</div></div></section>
-<section class="band"><div class="wrap"><div class="head head--split rv"><div>{label("AUF DER BAUSTELLE")}<h2>Planung, die umgesetzt wird.</h2></div><p>Wir planen nicht nur am Tisch. In der Bauleitung begleiten wir Neubau und Kernsanierung bis zur Abnahme – über 80 Wohneinheiten bisher.</p></div>
+<section class="band"><div class="wrap"><div class="head head--split rv"><div>{label("AUF DER BAUSTELLE")}<h2>Vom Plan auf die Baustelle.</h2></div><p>Wir planen nicht nur am Tisch. In der Bauleitung begleiten wir Neubau und Kernsanierung bis zur Abnahme – über 80 Wohneinheiten bisher.</p></div>
  <div class="praxis rv">{''.join(f'<figure class="rv-img">{img(k, "(max-width: 760px) 100vw, 33vw")}</figure>' for k in ["kerim-3", "schwerte-1", "huenxe-5"])}</div></div></section>
 {sec_numbers()}
 {sec_cta("Sprechen wir über Ihr Vorhaben.")}'''
-    page(path, 'Über uns | Architekt Kerim Başkurt, Waltrop | Başkurt – Atelier für Architektur',
-         'Başkurt – Atelier für Architektur: inhabergeführtes Architekturbüro in Waltrop, Kerim Başkurt, Architekt AKNW. Nutzungsänderung, Wohnungsbau, Gewerbe und Bauleitung – deutschlandweit.',
+    page(path, 'Über uns | Architekt Kerim Başkurt, Waltrop | Başkurt',
+         'Inhabergeführtes Architekturbüro in Waltrop: Kerim Başkurt, Architekt AKNW. Nutzungsänderung, Wohnungsbau, Gewerbe und Bauleitung – in NRW und deutschlandweit.',
          body, '/ueber-uns', ld=[crumbs_ld([("Start", "/"), ("Über uns", path)]), person_ld()], ogimg='kerim-1')
 
 def person_ld():
@@ -582,7 +582,7 @@ def build_contact():
   <div>{label("TELEFON")}<p class="big"><a href="tel:{SITE["phone_href"]}">{e(SITE["phone"])}</a></p></div>
   <div>{label("E-MAIL")}<p class="big"><a href="mailto:{SITE["mail"]}">{e(SITE["mail"])}</a></p></div>
   <p>Büro in Waltrop, Projekte in Dortmund, Essen, Bochum, Unna, im Ruhrgebiet und deutschlandweit.</p></div></div></section>'''
-    page(path, 'Kontakt | Architekt anfragen | Başkurt – Atelier für Architektur, Waltrop',
+    page(path, 'Kontakt | Architekt in Waltrop anfragen | Başkurt',
          'Kontakt zu Başkurt – Atelier für Architektur in Waltrop: Projektanfrage für Nutzungsänderung, Neubau, Umbau, Bauantrag und Bauleitung – Telefon, E-Mail oder Formular.',
          body, '/kontakt', ld=[crumbs_ld([("Start", "/"), ("Kontakt", path)])])
 
@@ -673,8 +673,8 @@ def build_area():
 {sec_services_index()}
 <section class="band"><div class="wrap cols2"><div class="rv">{label("HÄUFIGE FRAGEN")}<h2>Architekt in NRW: kurz beantwortet.</h2></div><div class="rv">{faq_html(faq)}</div></div></section>
 {sec_cta()}'''
-    page(path, 'Architekt NRW | Architekturbüro für Neubau, Umbau & Bauantrag | Başkurt',
-         'Architekt in NRW: Başkurt – Atelier für Architektur aus Waltrop plant Neubau, Umbau, Nutzungsänderung, Bauantrag, Innenarchitektur und Bauleitung in Essen, Dortmund, Bochum, Unna und deutschlandweit.',
+    page(path, 'Architekt NRW | Architekturbüro für Neubau & Umbau | Başkurt',
+         'Architekt in NRW aus Waltrop: Neubau, Umbau, Nutzungsänderung, Bauantrag und Bauleitung in Essen, Dortmund, Bochum, Unna und deutschlandweit.',
          body, '', ld=[crumbs_ld([("Start", "/"), ("Architekt NRW", path)]), faq_ld(faq)])
 
 def build_cities():
@@ -709,7 +709,7 @@ def build_journal():
  {label("WISSEN")}<h1 class="line">Bauen verstehen.</h1><p class="lead">Baurecht, Genehmigung und Planung verständlich erklärt – aus der Praxis eines Architekturbüros. Regelmäßig neue Beiträge.</p></div></section>
 <section class="band"><div class="wrap"><div class="jgrid">{cards}</div></div></section>
 {sec_cta()}'''
-    page(path, 'Wissen: Baurecht, Bauantrag & Nutzungsänderung erklärt | Başkurt Architekten',
+    page(path, 'Wissen: Baurecht & Bauantrag erklärt | Başkurt',
          'Fachbeiträge vom Architekten: Bau-Turbo § 246e BauGB, Nutzungsänderung in NRW, Aufteilungsplan und Abgeschlossenheitsbescheinigung – verständlich und aktuell.',
          body, '/wissen', ld=[crumbs_ld([("Start", "/"), ("Wissen", path)])])
     for j in JOURNAL:
@@ -728,7 +728,7 @@ def build_journal():
         ld = [crumbs_ld([("Start", "/"), ("Wissen", "/wissen"), (j["title"], p)]),
               {"@context": "https://schema.org", "@type": "BlogPosting", "headline": j['title'], "description": j['meta'], "datePublished": j['date'], "dateModified": j['date'],
                "inLanguage": "de-DE", "url": D + p, "author": {"@type": "Person", "@id": D + "/#kerim", "name": SITE["owner"], "jobTitle": "Architekt (AKNW)", "url": D + "/ueber-uns"}, "publisher": {"@type": "Organization", "@id": D + "/#atelier", "name": SITE["name"], "url": D + "/"}, "image": D + "/og/" + og_jpg("kerim-1"), "mainEntityOfPage": D + p}]
-        page(p, j['title'] + ' | Başkurt Architekten', j['meta'], body, '/wissen', ld=ld, ogimg='kerim-1')
+        page(p, j.get('seo', j['title'] + ' | Başkurt'), j['meta'], body, '/wissen', ld=ld, ogimg='kerim-1')
 
 def build_meta_files():
     urls = [p for p in PAGES if p not in ('/404', '/impressum', '/datenschutz', '/agb')]
