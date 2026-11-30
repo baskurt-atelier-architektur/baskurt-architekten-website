@@ -4,5 +4,10 @@
  "/ausfuhrungsplanung-bauleitung-nrw": "/bauleitung",
  "/architekt-fur-bauantrag-genehmigungsplanung-in-nrw": "/bauantrag",
  "/architekt-leistungen": "/leistungen",
- "/bauantrag-waltrop": "/architekt-waltrop"
+ "/bauantrag-waltrop": "/architekt-waltrop",
+ "/checks": "/grundstucks-check",
+ "/check": "/grundstucks-check",
+ "/gebaeude-check": "/grundstucks-check",
+ "/bauzaun": "/",
+ "/baustelle": "/"
 }

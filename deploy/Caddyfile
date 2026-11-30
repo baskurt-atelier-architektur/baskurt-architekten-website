@@ -11,6 +11,11 @@ www.baskurt-architekten.de {
     redir /architekt-fur-bauantrag-genehmigungsplanung-in-nrw https://www.baskurt-architekten.de/bauantrag permanent
     redir /architekt-leistungen https://www.baskurt-architekten.de/leistungen permanent
     redir /bauantrag-waltrop https://www.baskurt-architekten.de/architekt-waltrop permanent
+    redir /checks https://www.baskurt-architekten.de/grundstucks-check permanent
+    redir /check https://www.baskurt-architekten.de/grundstucks-check permanent
+    redir /gebaeude-check https://www.baskurt-architekten.de/grundstucks-check permanent
+    redir /bauzaun https://www.baskurt-architekten.de/ permanent
+    redir /baustelle https://www.baskurt-architekten.de/ permanent
     @slash path_regexp slash ^(.+)/$
     redir @slash {re.slash.1} permanent
     try_files {path} {path}/index.html
