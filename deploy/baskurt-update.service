@@ -1,0 +1,8 @@
+[Unit]
+Description=Baskurt Architekten - neue Webseiten-Version von GitHub holen
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/baskurt-update

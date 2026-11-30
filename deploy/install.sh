@@ -2,12 +2,16 @@
 # Installiert oder aktualisiert baskurt-architekten.de auf dem IONOS-VPS.
 # leuchtseite.de und mein-ki-architekt.de werden nicht verändert.
 set -euo pipefail
-REPO=https://codeload.github.com/baskurt-atelier-architektur/baskurt-architekten-website/tar.gz/refs/heads/main
+GH=baskurt-atelier-architektur/baskurt-architekten-website
+# Version: vom automatischen Update uebergeben, sonst aktuellen Stand von GitHub holen
+SHA=${REPO_REF:-$(curl -fsS -H 'Accept: application/vnd.github.sha' "https://api.github.com/repos/$GH/commits/main" || echo main)}
+REPO=https://codeload.github.com/$GH/tar.gz/$SHA
 WEB=/var/www/baskurt-architekten
 CF=/etc/caddy/Caddyfile
 TS=$(date +%Y%m%d-%H%M%S)
 echo "== 1/6 Sicherung der Caddy-Einstellungen nach /root/caddy-backup-$TS"
 cp -a /etc/caddy "/root/caddy-backup-$TS"
+ls -1dt /root/caddy-backup-* 2>/dev/null | tail -n +11 | xargs -r rm -rf
 echo "== 2/6 Webseite laden"
 TMP=$(mktemp -d)
 curl -fsSL "$REPO" | tar xz -C "$TMP"
@@ -40,6 +44,13 @@ if [ -f /etc/baskurt-anfrage.env ]; then
 else
   echo "   Postfach noch nicht eingerichtet: spaeter mit  bash /root/mail.sh"
 fi
+echo "   Automatisches Update einrichten"
+install -m 755 "$SRC/deploy/auto-update.sh" /usr/local/sbin/baskurt-update
+cp "$SRC/deploy/baskurt-update.service" "$SRC/deploy/baskurt-update.timer" /etc/systemd/system/
+systemctl daemon-reload; systemctl enable --now baskurt-update.timer >/dev/null 2>&1
+mkdir -p /var/lib/baskurt-update
+[[ "$SHA" =~ ^[0-9a-f]{40}$ ]] && echo "$SHA" > /var/lib/baskurt-update/sha
+cp -f "$SRC/deploy/install.sh" /root/b.sh
 curl -fsSL -o /root/mail.sh https://raw.githubusercontent.com/baskurt-atelier-architektur/baskurt-architekten-website/main/deploy/mail.sh || true
 echo "== 5/6 Caddy neu laden"
 systemctl reload caddy
@@ -51,5 +62,7 @@ echo "baskurt Unterseite:     $(code -k --resolve www.baskurt-architekten.de:443
 echo "Formular-Dienst:        $(systemctl is-active baskurt-anfrage || true)"
 echo "leuchtseite.de:         $(code https://leuchtseite.de/)"
 echo "mein-ki-architekt.de:   $(code https://mein-ki-architekt.de/)"
+echo "Automatisches Update:   $(systemctl is-active baskurt-update.timer || true)"
+echo "Version:                $SHA"
 echo "FERTIG $TS"
 rm -rf "$TMP"
