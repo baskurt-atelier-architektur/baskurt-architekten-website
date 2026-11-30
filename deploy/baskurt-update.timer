@@ -1,0 +1,10 @@
+[Unit]
+Description=Baskurt Architekten - alle 5 Minuten nach Updates sehen
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,630 @@
+{
+"essen-1": {
+"alt": "Visualisierung: Bürogebäude nach der Nutzungsänderung zum Boardinghouse, Essen",
+"w": 1679,
+"h": 937,
+"t": [
+800,
+1400,
+1679
+]
+},
+"essen-2": {
+"alt": "Visualisierung: Straßenansicht des geplanten Boardinghouses, Essen",
+"w": 1357,
+"h": 1159,
+"t": [
+800,
+1357
+]
+},
+"ennepetal-1": {
+"alt": "Visualisierung: Mehrfamilienhaus mit 24 Wohnungen im herbstlichen Quartier, Vogelperspektive",
+"w": 1672,
+"h": 941,
+"t": [
+800,
+1400,
+1672
+]
+},
+"ennepetal-2": {
+"alt": "Visualisierung: öffentlich gefördertes Mehrfamilienhaus mit 22 Wohneinheiten, Ennepetal",
+"w": 1536,
+"h": 1024,
+"t": [
+800,
+1536
+]
+},
+"ennepetal-3": {
+"alt": "Visualisierung: Straßenansicht des geförderten Mehrfamilienhauses, Ennepetal",
+"w": 1536,
+"h": 1024,
+"t": [
+800,
+1536
+]
+},
+"ennepetal-4": {
+"alt": "Grundriss Erdgeschoss, Planungsstand mit 22 Wohneinheiten (Bauvorbescheid)",
+"w": 2227,
+"h": 1742,
+"t": [
+800,
+1400,
+2227
+]
+},
+"ennepetal-5": {
+"alt": "Ansichten des geplanten Mehrfamilienhauses in Ennepetal",
+"w": 2312,
+"h": 1735,
+"t": [
+800,
+1400,
+2312
+]
+},
+"ennepetal-6": {
+"alt": "Gebäudeschnitt des geplanten Mehrfamilienhauses in Ennepetal",
+"w": 2149,
+"h": 1389,
+"t": [
+800,
+1400,
+2149
+]
+},
+"unna-1": {
+"alt": "Visualisierung: neues Bürogebäude mit Betriebsleiterhaus, Unna",
+"w": 1484,
+"h": 894,
+"t": [
+800,
+1484
+]
+},
+"unna-2": {
+"alt": "Visualisierung: Gartenansicht von Bürogebäude und Betriebsleiterhaus, Unna",
+"w": 1209,
+"h": 954,
+"t": [
+800,
+1209
+]
+},
+"unna-3": {
+"alt": "Visualisierung: Rückansicht des Bürogebäudes, Unna",
+"w": 1672,
+"h": 941,
+"t": [
+800,
+1400,
+1672
+]
+},
+"unna-4": {
+"alt": "Baustelle: Rohbau des neuen Bürogebäudes in Unna",
+"w": 2400,
+"h": 1800,
+"t": [
+800,
+1400,
+2400
+]
+},
+"unna-5": {
+"alt": "Baustelle: Baufortschritt am Bürogebäude in Unna",
+"w": 1800,
+"h": 2400,
+"t": [
+800,
+1400,
+1800
+]
+},
+"unna-6": {
+"alt": "Grundriss des neuen Bürogebäudes in Unna",
+"w": 2364,
+"h": 1923,
+"t": [
+800,
+1400,
+2364
+]
+},
+"unna-7": {
+"alt": "Ansichten des Bürogebäudes mit Betriebsleiterhaus",
+"w": 2300,
+"h": 2028,
+"t": [
+800,
+1400,
+2300
+]
+},
+"unna-8": {
+"alt": "Gebäudeschnitt des Bürogebäudes in Unna",
+"w": 2325,
+"h": 2034,
+"t": [
+800,
+1400,
+2325
+]
+},
+"dortmund-1": {
+"alt": "Visualisierung: gefördertes Mehrfamilienhaus mit fünf Wohneinheiten in zweiter Reihe, Dortmund",
+"w": 1445,
+"h": 928,
+"t": [
+800,
+1445
+]
+},
+"dortmund-2": {
+"alt": "Visualisierung: Rückseite des Mehrfamilienhauses, Dortmund",
+"w": 1624,
+"h": 969,
+"t": [
+800,
+1400,
+1624
+]
+},
+"dortmund-3": {
+"alt": "Grundriss Erdgeschoss des Mehrfamilienhauses in Dortmund",
+"w": 2256,
+"h": 1868,
+"t": [
+800,
+1400,
+2256
+]
+},
+"dortmund-4": {
+"alt": "Ansichten des Mehrfamilienhauses in Dortmund",
+"w": 2400,
+"h": 1787,
+"t": [
+800,
+1400,
+2400
+]
+},
+"dortmund-5": {
+"alt": "Gebäudeschnitte des Mehrfamilienhauses in Dortmund",
+"w": 2396,
+"h": 1993,
+"t": [
+800,
+1400,
+2396
+]
+},
+"bochum-1": {
+"alt": "Visualisierung: Wohnband aus sechs Baukörpern, Bochum",
+"w": 1536,
+"h": 1024,
+"t": [
+800,
+1536
+]
+},
+"bochum-2": {
+"alt": "Visualisierung: Mehrfamilienhäuser mit Laubengang, Bochum",
+"w": 1536,
+"h": 1024,
+"t": [
+800,
+1536
+]
+},
+"bochum-3": {
+"alt": "Visualisierung: Laubengang der Wohnbebauung, Bochum",
+"w": 1536,
+"h": 1024,
+"t": [
+800,
+1536
+]
+},
+"bochum-4": {
+"alt": "Visualisierung: Gartenseite der Wohnbebauung, Bochum",
+"w": 1536,
+"h": 1024,
+"t": [
+800,
+1536
+]
+},
+"bochum-5": {
+"alt": "Städtebauliche Entwurfsskizze des Wohnbands",
+"w": 1894,
+"h": 1435,
+"t": [
+800,
+1400,
+1894
+]
+},
+"bochum-6": {
+"alt": "Ansichten des Wohnbaukonzepts in Bochum",
+"w": 2400,
+"h": 1629,
+"t": [
+800,
+1400,
+2400
+]
+},
+"bochum-7": {
+"alt": "Gebäudeschnitt der Wohnbebauung in Bochum",
+"w": 2400,
+"h": 1717,
+"t": [
+800,
+1400,
+2400
+]
+},
+"huenxe-1": {
+"alt": "Visualisierung: Einfamilienhaus mit modernem Anbau, Hünxe",
+"w": 1336,
+"h": 1065,
+"t": [
+800,
+1336
+]
+},
+"huenxe-2": {
+"alt": "Visualisierung: Bestand und Erweiterung von der Gartenseite, Hünxe",
+"w": 1336,
+"h": 1080,
+"t": [
+800,
+1336
+]
+},
+"huenxe-3": {
+"alt": "Baustelle: Rohbau der Erweiterung in Hünxe",
+"w": 2400,
+"h": 1800,
+"t": [
+800,
+1400,
+2400
+]
+},
+"huenxe-4": {
+"alt": "Baustelle: Anbau an das bestehende Einfamilienhaus",
+"w": 1800,
+"h": 2400,
+"t": [
+800,
+1400,
+1800
+]
+},
+"huenxe-5": {
+"alt": "Baustelle: neuer Anbau während der Ausführung",
+"w": 1800,
+"h": 2400,
+"t": [
+800,
+1400,
+1800
+]
+},
+"huenxe-6": {
+"alt": "Ansicht Süd: Bestand und Erweiterung im Farbplan",
+"w": 2197,
+"h": 1334,
+"t": [
+800,
+1400,
+2197
+]
+},
+"fehmarn-1": {
+"alt": "Visualisierung: Einfamilienhaus mit Erweiterung in Klinker, Fehmarn",
+"w": 1448,
+"h": 1025,
+"t": [
+800,
+1448
+]
+},
+"fehmarn-2": {
+"alt": "Visualisierung: Variante mit hellem Putz für die Erweiterung",
+"w": 1448,
+"h": 795,
+"t": [
+800,
+1448
+]
+},
+"fehmarn-3": {
+"alt": "Visualisierung: 3D-Längsschnitt durch Bestand und Erweiterung",
+"w": 1774,
+"h": 887,
+"t": [
+800,
+1400,
+1774
+]
+},
+"fehmarn-4": {
+"alt": "Visualisierung: 3D-Querschnitt durch Bestand und Erweiterung",
+"w": 1402,
+"h": 1122,
+"t": [
+800,
+1402
+]
+},
+"fehmarn-5": {
+"alt": "Visualisierung: Küche, Essen und Wohnen als zusammenhängende Raumfolge",
+"w": 1732,
+"h": 908,
+"t": [
+800,
+1400,
+1732
+]
+},
+"fehmarn-6": {
+"alt": "Visualisierung: Wohnbereich in der Erweiterung",
+"w": 1448,
+"h": 954,
+"t": [
+800,
+1448
+]
+},
+"saal-1": {
+"alt": "Visualisierung: Festsaal mit Kronleuchtern, Lichterketten und Fensterfront",
+"w": 3840,
+"h": 2698,
+"t": [
+800,
+1400,
+2400
+]
+},
+"saal-2": {
+"alt": "Visualisierung: Blick vom Eingang über den Mittelgang zum Brauttisch",
+"w": 3840,
+"h": 2702,
+"t": [
+800,
+1400,
+2400
+]
+},
+"saal-3": {
+"alt": "Visualisierung: Brauttisch mit Rückwand und DJ-Bereich",
+"w": 3840,
+"h": 2698,
+"t": [
+800,
+1400,
+2400
+]
+},
+"saal-4": {
+"alt": "Visualisierung: Saal mit Fensterfront und umlaufender Lichtvoute",
+"w": 3840,
+"h": 2698,
+"t": [
+800,
+1400,
+2400
+]
+},
+"saal-5": {
+"alt": "Visualisierung: Bar und Buffet mit gepolsterten Tresen",
+"w": 3840,
+"h": 2702,
+"t": [
+800,
+1400,
+2400
+]
+},
+"saal-6": {
+"alt": "Visualisierung: Fotowand mit Blumeninstallation und beleuchteten Bögen",
+"w": 3073,
+"h": 3840,
+"t": [
+800,
+1400,
+2400
+]
+},
+"auft-1": {
+"alt": "Aufteilungsplan (Ausschnitt): Erdgeschoss eines Mehrfamilienhauses mit Gewerbeeinheit, Räume nach Einheiten nummeriert",
+"w": 3260,
+"h": 1955,
+"t": [
+800,
+1400,
+2400
+]
+},
+"efh-1": {
+"alt": "Visualisierung: Wohnraum mit Galerie, Kamin und Blick in die Küche",
+"w": 2576,
+"h": 1449,
+"t": [
+800,
+1400,
+2400
+]
+},
+"efh-2": {
+"alt": "Visualisierung: Wohnraum und Küche mit Kamin als Raumteiler",
+"w": 2576,
+"h": 1449,
+"t": [
+800,
+1400,
+2400
+]
+},
+"efh-3": {
+"alt": "Visualisierung: Wohnraum mit raumhoher Verglasung zum Garten",
+"w": 2576,
+"h": 1449,
+"t": [
+800,
+1400,
+2400
+]
+},
+"efh-4": {
+"alt": "Visualisierung: Entree mit Garderobe in dunklem Holz und Treppe mit Glasbrüstung",
+"w": 2576,
+"h": 1449,
+"t": [
+800,
+1400,
+2400
+]
+},
+"kerim-1": {
+"alt": "Kerim Başkurt, Architekt AKNW, Inhaber von Başkurt – Atelier für Architektur",
+"w": 1536,
+"h": 1024,
+"t": [
+800,
+1536
+]
+},
+"kerim-2": {
+"alt": "Kerim Başkurt bei der Bauleitung auf der Baustelle eines Mehrfamilienhauses",
+"w": 690,
+"h": 1368,
+"t": [
+690
+]
+},
+"kerim-3": {
+"alt": "Kerim Başkurt bespricht auf der Baustelle den Bauablauf",
+"w": 1118,
+"h": 1300,
+"t": [
+800,
+1118
+]
+},
+"bottrop-1": {
+"alt": "Visualisierung: Mehrfamilienhaus mit 16 Wohnungen und Tiefgarage, Straßenseite aus der Vogelperspektive, Bottrop",
+"w": 1448,
+"h": 1086,
+"t": [
+800,
+1448
+]
+},
+"bottrop-2": {
+"alt": "Visualisierung: Gartenseite des Mehrfamilienhauses mit Staffelgeschoss, Bottrop",
+"w": 1448,
+"h": 1086,
+"t": [
+800,
+1448
+]
+},
+"schwerte-1": {
+"alt": "Foto: Mehrfamilienhaus mit 8 Wohneinheiten in Schwerte, Gartenseite kurz vor der Fertigstellung",
+"w": 1512,
+"h": 1200,
+"t": [
+800,
+1512
+]
+},
+"schwerte-2": {
+"alt": "Foto: Eingangsseite des Mehrfamilienhauses in Schwerte",
+"w": 1486,
+"h": 1512,
+"t": [
+800,
+1486
+]
+},
+"schwerte-3": {
+"alt": "Foto: Seitenansicht mit Balkonen, Außenanlagen in Arbeit, Schwerte",
+"w": 1192,
+"h": 1640,
+"t": [
+800,
+1192
+]
+},
+"schwerte-4": {
+"alt": "Foto: Wohnbereich mit offener Küche, Mehrfamilienhaus Schwerte",
+"w": 1512,
+"h": 1636,
+"t": [
+800,
+1512
+]
+},
+"schwerte-5": {
+"alt": "Foto: Zimmer mit bodentiefem Fenster, Mehrfamilienhaus Schwerte",
+"w": 1512,
+"h": 1766,
+"t": [
+800,
+1512
+]
+},
+"ascheberg-1": {
+"alt": "Foto: Rohbau mit Dachstuhl, geförderter Wohnungsbau in Ascheberg",
+"w": 1512,
+"h": 2016,
+"t": [
+800,
+1512
+]
+},
+"ascheberg-2": {
+"alt": "Foto: Bodenplatte von Haus 2, Ascheberg",
+"w": 1512,
+"h": 1136,
+"t": [
+800,
+1512
+]
+},
+"ascheberg-3": {
+"alt": "Foto: Balkonplatten im Rohbau, Ascheberg",
+"w": 1512,
+"h": 2016,
+"t": [
+800,
+1512
+]
+},
+"ascheberg-4": {
+"alt": "Foto: Wohnung im Rohbau, Ascheberg",
+"w": 1512,
+"h": 2016,
+"t": [
+800,
+1512
+]
+},
+"ascheberg-5": {
+"alt": "Foto: Dachstuhl aus Holz, Ascheberg",
+"w": 1512,
+"h": 1700,
+"t": [
+800,
+1512
+]
+}
+}
