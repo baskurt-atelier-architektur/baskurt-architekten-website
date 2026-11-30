@@ -186,7 +186,8 @@
     if (thread) { thread.style.setProperty('--p', p.toFixed(4)); tnum.textContent = Math.round(p * 100); thread.classList.toggle('is-on', scrollY > 200); }
     if (reel && drawReel) {
       const r = reel.getBoundingClientRect();
-      const q = reduce ? 1 : Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
+      const lead = innerHeight * 0.35; // schon beim Hereinscrollen beginnen, damit die Fläche nie leer ist
+      const q = reduce ? 1 : Math.min(1, Math.max(0, (lead - r.top) / Math.max(1, r.height - innerHeight + lead)));
       if (Math.abs(q - lastP) > 0.0005 || !drawReel.done) { lastP = q; drawReel(q); drawReel.done = true; }
     }
   };
