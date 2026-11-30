@@ -756,7 +756,7 @@ def build_meta_files():
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {D}/sitemap.xml\n')
     # Weiterleitungen alter Wix-URLs (für Caddy)
-    red = {'/projektentwicklung-planung-nrw': '/bauvoranfrage', '/genehmigungsplanung-nutzungsanderung-nrw': '/bauantrag', '/ausfuhrungsplanung-bauleitung-nrw': '/bauleitung', '/architekt-fur-bauantrag-genehmigungsplanung-in-nrw': '/bauantrag', '/architekt-leistungen': '/leistungen', '/bauantrag-waltrop': '/architekt-waltrop'}
+    red = {'/projektentwicklung-planung-nrw': '/bauvoranfrage', '/genehmigungsplanung-nutzungsanderung-nrw': '/bauantrag', '/ausfuhrungsplanung-bauleitung-nrw': '/bauleitung', '/architekt-fur-bauantrag-genehmigungsplanung-in-nrw': '/bauantrag', '/architekt-leistungen': '/leistungen', '/bauantrag-waltrop': '/architekt-waltrop', '/checks': '/grundstucks-check', '/check': '/grundstucks-check', '/gebaeude-check': '/grundstucks-check', '/bauzaun': '/', '/baustelle': '/'}
     # Server-Konfiguration für den IONOS-VPS (Caddy): saubere URLs ohne Schrägstrich, 301 für alte Wix-Adressen
     os.makedirs(os.path.join(ROOT, 'deploy'), exist_ok=True)
     rl = '\n'.join(f'    redir {a} {D}{bz} permanent' for a, bz in red.items())
