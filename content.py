@@ -4,6 +4,7 @@
 # Keine Adressen von Projekten, keine Bauherrennamen.
 
 SITE = {
+  'vat': 'DE460279264',
   'name': 'Başkurt – Atelier für Architektur',
   'short': 'Başkurt Atelier',
   'domain': 'https://www.baskurt-architekten.de',

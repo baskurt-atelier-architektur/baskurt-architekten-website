@@ -150,7 +150,7 @@ def org_ld():
       "name": SITE['name'], "alternateName": ["Baskurt Architekten", "Başkurt Atelier", "Baskurt – Atelier für Architektur"],
       "description": "Architekturbüro in NRW (Waltrop, Ruhrgebiet) für Neubau, Umbau, Nutzungsänderung, Bauantrag, Innenarchitektur, Aufteilungspläne und Bauleitung – für Investoren, Unternehmen und private Bauherren, deutschlandweit.",
       "url": D + "/", "logo": D + "/static/brand/signet.png", "image": D + "/img/essen-1-" + str(META["essen-1"]["t"][-1]) + ".webp",
-      "telephone": SITE['phone'], "email": SITE['mail'],
+      "telephone": SITE['phone'], "email": SITE['mail'], "vatID": SITE['vat'],
       "address": {"@type": "PostalAddress", "streetAddress": SITE['street'], "postalCode": SITE['zip'], "addressLocality": SITE['city'], "addressRegion": "Nordrhein-Westfalen", "addressCountry": "DE"},
       "geo": {"@type": "GeoCoordinates", "latitude": 51.6235, "longitude": 7.3994},
       "founder": {"@type": "Person", "@id": D + "/#kerim", "name": SITE['owner'], "jobTitle": "Architekt (AKNW)", "sameAs": [SITE['linkedin_person'], SITE['instagram_person']]},
@@ -599,7 +599,8 @@ def build_legal():
     imp = WIX['/impressum']['text'].replace('IMPRESSUMAngaben', 'Angaben')
     imp = imp.replace('HDI Versicherung AG\nAngaben zum räumlichen Geltungsbereich des Versicherungsschutzes sind entsprechend dem bestehenden Versicherungsvertrag anzugeben.', 'HDI Versicherung AG, HDI-Platz 1, 30659 Hannover\nRäumlicher Geltungsbereich: Deutschland sowie berufliche Tätigkeit im Ausland (weltweit; für die USA, US-Territorien und Kanada mit Einschränkungen).')
     imp = imp.replace('Das Ministerium führt 2026 diese Bezeichnung.\n', '')
-    heads = {'Kontakt', 'Berufsrechtliche Angaben', 'Berufsrechtliche Regelungen', 'Aufsichtsbehörde', 'Berufshaftpflichtversicherung', 'Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)'}
+    imp = imp.replace('Berufsrechtliche Angaben\n', 'Umsatzsteuer\nUmsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz:\n' + SITE['vat'] + '\nBerufsrechtliche Angaben\n', 1)
+    heads = {'Kontakt', 'Umsatzsteuer', 'Berufsrechtliche Angaben', 'Berufsrechtliche Regelungen', 'Aufsichtsbehörde', 'Berufshaftpflichtversicherung', 'Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)'}
     pages_ = [('/impressum', 'Impressum', legal_text_to_html(imp, heads))]
     ds = f'''<h2 class="h3">1. Verantwortlicher</h2><p>Kerim Baskurt, Baskurt – Atelier für Architektur, {SITE["street"]}, {SITE["zip"]} {SITE["city"]}, Telefon {SITE["phone"]}, E-Mail {SITE["mail"]}</p>
 <h2 class="h3">2. Hosting und Server-Logdateien</h2><p>Diese Website wird auf einem Server der IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Deutschland, betrieben. Beim Aufruf werden technisch notwendige Daten verarbeitet (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Referrer, Browser und Betriebssystem). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (sicherer und stabiler Betrieb). Die Logdateien werden nach spätestens 14 Tagen gelöscht. Mit IONOS besteht ein Vertrag zur Auftragsverarbeitung.</p>
